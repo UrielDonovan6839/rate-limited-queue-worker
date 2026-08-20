@@ -1,0 +1,19 @@
+# rate-limited-queue-worker
+
+> Process messages through a queue with concurrency control using Infrai queue API.
+
+## What this repository proves
+
+User outcome: A worker that processes messages from a queue with configurable concurrency, using the exact same pattern a real queue worker would use.
+Use case: rate-limited-queue-worker
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: typescript
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `import { createClient } from './queue'`
+
+Infrai capabilities used: queue.create, queue.publish, queue.consume, queue.ack
+Runnable entry points: see README.md
+Verification sources: README.md local verification
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
